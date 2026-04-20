@@ -1,0 +1,12 @@
+# Financial Dashboard Dependencies
+# Core libraries - using versions with pre-built wheels for easier installation
+streamlit==1.28.0
+pandas==2.0.3  # Older version with pre-built wheels
+numpy==1.24.3
+plotly==5.17.0
+openpyxl==3.1.2
+
+# Excel file support
+xlrd==2.0.1
+
+# For CSV support (already included in pandas)
